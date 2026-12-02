@@ -46,6 +46,7 @@ extra_css:
     - corte-laser-f1.css
     - impresion-3d.css
     - maquina-cnc.css
+    - practica_molde.css
 
 extra_javascript:
   - javascripts/mathjax.js
@@ -80,6 +81,7 @@ nav:
     - "Reporte carro F1": ProyectoDeIngenieriaAbraham/Reporte carro F1.md
     - "Impresión en 3D": ProyectoDeIngenieriaAbraham/Impresion en 3D.md
     - "Reporte Máquina CNC": ProyectoDeIngenieriaAbraham/Reporte Maquina CNC y grabado.md
+    - "Práctica Molde , Contramolde y Figura en estaño": ProyectoDeIngenieriaAbraham/Practica_Molde.md
   - "ProyectoCarro":
     - "Proyecto 1 Carro por BT": ProyectoCarro/Proyecto1CarroBT.md
     - "READ ME Carro": ProyectoCarro/READMECarro.md
