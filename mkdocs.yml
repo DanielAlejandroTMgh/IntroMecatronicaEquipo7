@@ -57,9 +57,10 @@ nav:
   - "DocumentacionClases Daniel Trejo":
       - "Clase 1": DanielDocumentacionClases/Clase28_08_26.md
       - "Clase 2": DanielDocumentacionClases/Clase04_09_26.md
-      - "Clase 3": DocumentacionClases/Demostracion08_09_26.md
+      - "Clase 3": DanielDocumentacionClases/Demostracion08_09_26.md
       - "Proyecto Puente": DanielDocumentacionClases/ProyectoCorteLaser.md
       - "Medidas bloques": DanielDocumentacionClases/practicaMaquinasIdit.md
+      - "Práctica Molde, Contramolde y Figura": DanielDocumentacionClases/Practica Molde Contramolde y Figura.md
   - "Prácticas":
       - "Practica 1": Practicas/Practica1.md
       - "Practica 2": Practicas/Practica2.md
