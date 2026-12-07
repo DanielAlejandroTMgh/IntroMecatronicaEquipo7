@@ -37,6 +37,47 @@
     </head>
     <body markdown="1">
         <h1>Control PID</h1>
+        <h2>Lazo abierto</h2>
+        <p class="texto">La primera parte de esta tarea consiste en programar el carro con una secuencia por tiempos y PWM fijo, siempre la misma, y medir en centímetros dónde termina el carro al cambiar el tipo de piso y el peso que lleva encima. La primera medición se hizo en el piso del salón y sin peso, como referencia.</p>
+        <table border="1">
+            <tr>
+                <th>Medición</th>
+                <th>Condición</th>
+                <th>Peso</th>
+                <th>Medición (cm)</th>
+                <th>Diferencia vs. salón</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Piso del salón (referencia)</td>
+                <td>Sin peso</td>
+                <td>51.5</td>
+                <td>—</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Alfombra rugosa</td>
+                <td>Sin peso</td>
+                <td>45.6</td>
+                <td>−5.9 cm (−11.5 %)</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Metal rugoso</td>
+                <td>Con peso</td>
+                <td>42.5</td>
+                <td>−9.0 cm (−17.5 %)</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Piso de cemento</td>
+                <td>Doble de peso</td>
+                <td>41.3</td>
+                <td>−10.2 cm (−19.8 %)</td>
+            </tr>
+        </table>
+        <p class="texto">Con exactamente la misma secuencia, el carro no terminó en el mismo lugar. Conforme aumentó la fricción del piso y el peso, la distancia bajó de 51.5 cm a 41.3 cm, una diferencia de casi 20 %. Como en lazo abierto el carro no tiene ningún sensor que mida lo que pasa, no puede compensar estas perturbaciones: el mismo comando no garantiza el mismo resultado.</p>
+        <h2>Lazo cerrado (demo PID)</h2>
         <p class="texto">La segunda parte de esta tarea consiste en ajustar los valores de un demo de controlador PID (Kp, Ki y Kd) para controlar una planta de segundo orden con un setpoint fijo de 1.0, y comparar cómo cambia la respuesta del sistema en cada intento.</p>
         <h2>Resultados</h2>
         <table border="1">
