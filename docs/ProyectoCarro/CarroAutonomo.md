@@ -74,7 +74,7 @@ El programa tiene que encontrar dos cosas en cada imagen: **el carro** y **la pe
 Un marcador ArUco es un cuadro blanco y negro, parecido a un código QR, que OpenCV reconoce muy rápido. Al nuestro le tocó el **ID 3** del diccionario `DICT_4X4_50`.
 
 <figure markdown>
-  ![Marcador ArUco ID 3](../recursos/imgs/PF_aruco_id3.png){ width="200" }
+  ![Marcador ArUco ID 3](https://raw.githubusercontent.com/Josepablo-png/Planeta-vegeta-/main/docs/recursos/imgs/PF_aruco_id3.png){ width="200" }
   <figcaption>Figura 1. Nuestro marcador: ArUco DICT_4X4_50, ID 3.</figcaption>
 </figure>
 
@@ -83,7 +83,7 @@ Lo imprimimos en papel mate de **7.2 × 7.2 cm**, con su borde blanco, pegado pl
 * **Posición:** el centro del marcador (promedio de sus 4 esquinas).
 * **Hacia dónde apunta (heading):** la dirección del centro hacia el punto medio del borde superior.
 
-![Pose con ArUco](../recursos/imgs/PF_pose_aruco.jpg)
+![Pose con ArUco](https://raw.githubusercontent.com/Josepablo-png/Planeta-vegeta-/main/docs/recursos/imgs/PF_pose_aruco.jpg)
 *Figura 2. Cómo se obtiene la pose del carro con las esquinas del marcador (fuente: presentación "Visión 101: Aplicaciones proyecto").*
 
 !!! info "Distancias en centímetros"
@@ -122,7 +122,7 @@ flowchart LR
 
 Con la posición del carro y la del objetivo (el marcador ID 0 o la pelota), el programa calcula dos errores:
 
-![Errores](../recursos/imgs/PF_errores.jpg)
+![Errores](https://raw.githubusercontent.com/Josepablo-png/Planeta-vegeta-/main/docs/recursos/imgs/PF_errores.jpg)
 *Figura 3. Error de distancia y error de ángulo (fuente: presentación "Visión 101: Aplicaciones proyecto").*
 
 | Error | Pregunta que responde | Controla |
