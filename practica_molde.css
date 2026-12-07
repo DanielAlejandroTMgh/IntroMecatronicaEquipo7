@@ -1,0 +1,28 @@
+/* Estilo de la práctica: molde, contramolde y figura */
+.md-content h1 {
+  color: #17324d;
+  font-weight: 750;
+  border-bottom: 3px solid #2a7f83;
+  padding-bottom: .45rem;
+  margin-bottom: 1.4rem;
+}
+.md-content h2 {
+  color: #176b73;
+  font-weight: 700;
+  margin-top: 2rem;
+}
+.md-content p {
+  line-height: 1.75;
+  text-align: justify;
+}
+.md-content img {
+  display: block;
+  max-width: min(100%, 680px);
+  max-height: 620px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  margin: 1rem auto 1.5rem;
+  border-radius: 6px;
+  box-shadow: 0 3px 14px rgba(20, 45, 65, .12);
+}
